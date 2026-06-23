@@ -1,0 +1,13 @@
+#Sistema operacional
+.DS_Store
+Thumbs.db
+
+#Editor
+.vscode/settings.json
+
+# Ignore all files in this directory
+*
+
+#arquivos temporarios
+*temp
+*.log
